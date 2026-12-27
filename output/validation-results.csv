@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"24 accepted, 0 rejected, 3 assets",records_read=24 accepted=24 rejected=0 assets=3,PASS,evidence/T01.log
+T02,Missing or empty input,Synthetic row with blank asset is rejected and not filled in,records_read=25 accepted=24 rejected=1 assets=3 | REJECTED line 26 (EVENT-9002): missing asset,PASS,evidence/T02.log
+T03,Constraint violation,Synthetic row with severity 'critical' is rejected,records_read=25 accepted=24 rejected=1 assets=3 | REJECTED line 26 (EVENT-9003): invalid severity 'critical',PASS,evidence/T03.log

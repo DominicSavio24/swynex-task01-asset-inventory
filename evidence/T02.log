@@ -1,0 +1,3 @@
+input=tests/T02_synthetic_missing_asset.csv
+records_read=25 accepted=24 rejected=1 assets=3
+REJECTED line 26 (EVENT-9002): missing asset
